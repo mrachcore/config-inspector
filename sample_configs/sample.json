@@ -1,0 +1,9 @@
+{
+  "debug": true,
+  "environment": "development",
+  "database": {
+    "password": "123456",
+    "host": "localhost"
+  },
+  "allowPublicAccess": true
+}
